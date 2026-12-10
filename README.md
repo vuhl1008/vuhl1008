@@ -15,7 +15,7 @@
 
 ### 🧠 AI & Machine Learning Libraries
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn" />
+  <img src="https://skillicons.dev/icons?i=pytorch,sklearn" />
 </p>
 
 ### 🛠 Tools, Databases & Cloud
@@ -28,15 +28,3 @@
   <img src="https://github-readme-stats.vercel.app/api/top-langs?username=vuhl1008&show_icons=true&locale=en&layout=compact&theme=radical" alt="vuhl1008" />
 </p>
 
----
-
-### ☕ Support:
-<a href="https://www.buymeacoffee.com/Vu Hoang">
-  <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="Buy Me A Coffee" />
-</a>
-
-<br />
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=auto&height=100&section=footer" />
-</p>
